@@ -1,7 +1,7 @@
 {
   "name": "dsh-decimal-ledger",
   "version": "0.1.0",
-  "description": "Zero-token double-entry accounting & financial ledger integrity auditor: flags direct wallet/account balance overwrites lacking journal entries, unbalanced single-sided debit/credit postings, transfers accepting zero/negative amounts, cross-currency arithmetic without FX normalization, and DELETE/UPDATE mutations on append-only ledger tables, plus a BigInt double-entry journal engine generator.",
+  "description": "Zero-token double-entry accounting & financial ledger auditor: flags direct balance overwrites lacking journal entries, unbalanced debit/credit postings, zero/negative transfers, cross-currency math without FX normalization, and UPDATE/DELETE on append-only ledgers, plus a BigInt journal generator.",
   "type": "module",
   "main": "./index.mjs",
   "exports": {
